@@ -42,12 +42,25 @@ SSL은 웹 브라우저와 서버 간의 통신에서 정보를 암호화함으�
 
 ※ AS(Active Standby) 구성 ? 장애시 서비스를 이전하여 운영하는 형태로 구성, 운영시스템이라고 부르는 메인서버가 장애시 서비스 장애를 인지하는 즉시 서브 서버로 서비스를 수동 이전한다.
 
-※ MCI ? 발췌 : 기존 대면채널에 하고 있는 서비스로서 MCI로 뚫려있는 망이 있었음
 ※ 라우팅 ?
 ※ 라우터 ?
 ※ 라우팅 프로토콜 ?
 ※ CIDR ?
-  
+
+※ MCI ? 발췌 : 기존 대면채널에 하고 있는 서비스로서 MCI로 뚫려있는 망이 있었음
+※ VDI ?
+※ NCP ?
+※ IDS ?
+※ IPS ?
+※ Object Storage ?
+※ 넥서스 레파지토리 ?
+
+※ Kubernetes Service ?
+※ Ambari agent ?
+
+※ Jupyter Lap ?
+※ Jupyter Hub ?
+※ Jupyter Notebook ?  
 
 
  
