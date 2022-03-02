@@ -46,6 +46,14 @@ SSL은 웹 브라우저와 서버 간의 통신에서 정보를 암호화함으�
 
 ※ HDFS ? 하둡 환경에서 분산 파일 시스템 기능을 담당하는 합둡의 주요 모듈입니다.
 
+※ CUDA ?
+- 
+
+※ KUDU ? 
+- HDFS 내에서 parquet 파일의 처리를 담당
+
+※ H BASE ? 
+- HDFS 내에서 json 파일의 처리를 담당
 
 ※ 라우팅 ?
 ※ 라우터 ?
@@ -66,7 +74,6 @@ SSL은 웹 브라우저와 서버 간의 통신에서 정보를 암호화함으�
 ※ Jupyter Lap ?
 ※ Jupyter Hub ?
 ※ Jupyter Notebook ?  
-
 
 ※ ElasticSearch
 ※ kibna ? Elastic Stack을 기반으로 구축된 오픈소스 프론트엔드 애플리케이션으로, Elastisearch에서 색인된 데이터를 검색하고 시각화하는 기능을 제공합니다.
