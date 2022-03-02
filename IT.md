@@ -49,11 +49,11 @@ SSL은 웹 브라우저와 서버 간의 통신에서 정보를 암호화함으�
 ※ CUDA ?
 - 
 
-※ KUDU ? 
-- HDFS 내에서 parquet 파일의 처리를 담당
+※ KUDU ? HDFS 내에서 parquet 파일의 처리를 담당. 
 
-※ H BASE ? 
-- HDFS 내에서 json 파일의 처리를 담당
+※ H BASE ? append-only, immutable 특성을 가짐, HDFS에 저장된 파일은 수정이 불가능하다.(덮어쓰기 수정 가능) low latency로 I/O 지연 최소화, 컬럼베이스 스토리지, 
+
+※ Low latency ? 컴퓨터의 I/O 사이의 과정에서 지연을 최소화 하는 것이다.
 
 ※ 라우팅 ?
 ※ 라우터 ?
